@@ -1,71 +1,55 @@
+# OSL_ANALYSIS
 
-# OSL_CGCD
-
-Program for the deconvolution of OSL curves using the CGCD method.
+A comprehensive simulation program for analyzing photostimulation, irradiation,
+thermal washing, and optical washing processes in optically and thermally
+stimulated materials.
 
 ## Author
 **EDWIN JOEL PILCO QUISPE**  
 Email: edwinpilco10@gmail.com
 
 ## Description
-This package allows you to analyze and deconvolute OSL (Optically Stimulated Luminescence) curves using the CGCD method. It includes tools to process Excel files, fit curves, and save results.
+This package provides a sophisticated computational framework for modeling
+charge carrier dynamics in materials subjected to optical and thermal
+stimulation. It implements advanced physical models for optically stimulated
+luminescence (OSL) and radiation dosimetry applications.
+
+## Key Features
+
+### Multi-Process Simulation
+- **Photostimulation Analysis**: Wavelength-dependent photoionization
+  cross-section calculations with Gaussian light source simulation
+- **Irradiation Modeling**: Trap filling dynamics during radiation exposure
+  with competition effects
+- **Thermal Washing**: Thermal release of trapped charges using the
+  TTOR (Two-Trap One-Recombination center) model
+- **Optical Washing**: Combined thermal–optical stimulation effects analysis
+
+### Advanced Physical Models
+- Extended TTOR model with three eV electron traps (user selected)
+- Temperature-dependent detrapping via Arrhenius equation
+- Wavelength-dependent photoionization probabilities
+- Charge neutrality verification and validation
+
+### Flexible Input System
+Supports:
+- Single values: `470`
+- Ranges: `300,400,25`
+- Multiple values: `300-350-400`
+
+## Output
+- Three-panel diagnostic plots per simulation
+- Publication-quality PNG images (300 DPI)
+- Tab-delimited text files (Origin / Excel compatible)
+- Pandas DataFrames
+- Automatic Google Colab download support
+
+## Scientific Applications
+- Radiation dosimetry and OSL dosimeter characterization
+- Material science defect studies
 
 ## Installation
-You can install the package from PyPI:
 
+### From PyPI
 ```bash
-python -m pip install OSL_CGCD
-```
-
-Or install it locally from the generated `.whl` file:
-
-```bash
-cd dist
-python -m pip install osl_cgcd-0.1.1-py3-none-any.whl
-```
-
-## Basic Usage
-Create a script and use the included module:
-
-```python
-from OSL_CGCD import modulo
-<<<<<<< HEAD
-# Example: run analysis functions
-=======
-# Ejemplo de uso: ejecutar funciones de análisis
->>>>>>> 5882aa6f15235a4163d5a83757f74e2cb5de888b
-```
-
-## Package Structure
-
-<<<<<<< HEAD
-- `modulo.py`: Deconvolution of OSL curves from Excel files. Allows you to select the file to process and saves results in the `deconvolution_results` folder. Combines results from several columns into a single continuous file for further analysis.
-
-## Example Execution
-1. Run `modulo.py` to process your Excel file:
-	```bash
-	python src/OSL_CGCD/modulo.py
-	```
-=======
-- `modulo1.py`: Deconvolución de curvas OSL a partir de archivos Excel. Permite seleccionar el archivo a procesar y guarda los resultados en la carpeta `deconvolution_results`. Combina los resultados de varias columnas en un solo archivo continuo para análisis posterior.
-
->>>>>>> 5882aa6f15235a4163d5a83757f74e2cb5de888b
-
-## Publishing to PyPI
-To publish a new version:
-1. Update the version in `setup.py`.
-2. Build the package:
-	```bash
-	python -m build
-	```
-3. Upload the package:
-	```bash
-	python -m twine upload dist/*
-	```
-
-## Requirements
-- Python >= 3.6
-- Recommended packages: numpy, scipy, matplotlib, pandas, prettytable
-
-## License
-This project is free to use for academic and personal purposes.
+python -m pip install OSL_ANALYSIS

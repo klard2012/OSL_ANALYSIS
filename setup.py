@@ -5,16 +5,16 @@ with open(os.path.join(os.path.dirname(__file__), 'README.md'), encoding='utf-8'
     long_description = f.read()
 
 setup(
-    name='OSL_CGCD',
-    version='0.1.5',
+    name='OSL_ANALYSIS',
+    version='0.1.1',
     packages=find_packages(where='src'),
     package_dir={'': 'src'},
-    description='programa para la deconvolución de curvas OSL utilizando el método CGCD',
+    description='program for the analysis of physical processes of OSL curves',
     long_description=long_description,
     long_description_content_type='text/markdown',
     author='EDWIN JOEL PILCO QUISPE',
     author_email='edwinpilco10@gmail.com',
-    url='https://pypi.org/project/OSL_CGCD/',
+    url='https://pypi.org/project/OSL_ANALYSIS/',
     install_requires=[],
     python_requires='>=3.6',
     classifiers=[
